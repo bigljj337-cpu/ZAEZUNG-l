@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>재정T의 깜짝 이벤트</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎉 재정T의 깜짝 이벤트 🎉</h1>
+            <p class="subtitle">당일 재정t의 추첨 번호 6자리와 가장 같은 숫자가 많은 사람에게 소정의 상품 증정!</p>
+        </header>
+
+        <main>
+            <div class="lotto-machine">
+                <div class="machine-dome" id="machine-dome">
+                    <!-- Physics balls will be generated here -->
+                </div>
+                <div class="machine-pipe"></div>
+                
+                <div class="balls-container" id="current-balls">
+                    <div class="ball placeholder">?</div>
+                    <div class="ball placeholder">?</div>
+                    <div class="ball placeholder">?</div>
+                    <div class="ball placeholder">?</div>
+                    <div class="ball placeholder">?</div>
+                    <div class="ball placeholder">?</div>
+                </div>
+                <button id="draw-btn" class="btn primary-btn">추첨하기 (<span id="draw-count">0</span>/3)</button>
+            </div>
+
+            <div class="history-section" id="history-section" style="display: none;">
+                <h2>나의 추첨 결과 (최대 3회)</h2>
+                <div id="draw-history" class="history-list">
+                    <!-- History items will be inserted here -->
+                </div>
+            </div>
+
+            <div class="submission-section" id="submission-section" style="display: none;">
+                <h2>기록 제출하기</h2>
+                <p>선택한 번호: <strong id="selected-numbers-display" style="color: var(--primary);"></strong></p>
+                <div class="input-group">
+                    <input type="text" id="player-name" placeholder="이름을 입력하세요" maxlength="10">
+                    <button id="submit-btn" class="btn success-btn">기록 올리기</button>
+                </div>
+            </div>
+        </main>
+
+        <aside class="leaderboard-section">
+            <h2>🏆 참여 기록 🏆</h2>
+            <div id="leaderboard" class="leaderboard-list">
+                <!-- Leaderboard entries -->
+            </div>
+        </aside>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
